@@ -1,0 +1,181 @@
+body{
+    margin:0;
+    font-family: Arial,Helvetica, sans-serif;
+     scroll-behavior:smooth;
+    padding-top: 10px;
+}
+
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    background: transparent;
+    color:rgba(166, 234, 251, 0.7);
+    position:fixed;
+    top: 0;
+    left: 0;
+    width:100%;
+    box-sizing: border-box;
+    z-index:1000;
+}
+
+
+nav a{
+    color: white;
+    margin-left:40px;
+    text-decoration:none;
+    transition:0.5s;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+.logo-area{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo{
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+.banner{
+    height: 100vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('Imagenes/banner2.png') no-repeat center center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    animation: fadeIn 5s ease-in-out;
+}
+
+.banner h1{
+    font-size: 70px;
+}
+
+.banner p {
+    font-size: 35px;
+}
+
+.overlay{
+    padding:40px;
+    border-radius:10px;
+}
+
+.banner button{
+    padding:12px 25px;
+    background:#98ff98;
+    border:none;
+    cursor:pointer;
+    transition:0.3s;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.banner button:hover{
+    transform:scale(1.1);
+    background: grey;
+}
+
+
+.estadisticas{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin:50px;
+}
+
+.card{
+    background:rgb(2, 96, 108);
+    padding:20px;
+    width:150px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    transition:0.5s;
+}
+
+.card:hover{
+    transform:translateY(-15px);
+}
+
+
+.formulario{
+    text-align:center;
+}
+
+form input, form textarea{
+    display:block;
+    margin:10px auto;
+    padding:10px;
+    width:300px;
+}
+
+form button{
+    padding:10px 20px;
+    background:#1e3c72;
+    color:white;
+    border:none;
+    border-radius: 10px;
+}
+
+
+.lista{
+    text-align:center;
+}
+
+.tarea{
+    background:#f4f4f4;
+    width:400px;
+    margin:20px auto;
+    padding:15px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.tarea:hover{
+    transform:scale(1.03);
+}
+
+.estado{
+    background:green;
+    color:white;
+    padding:5px 10px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.eliminar{
+    background:red;
+    color:white;
+    padding:5px 10px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.estado-texto.Pendiente{
+    color:orange;
+}
+
+.estado-texto.Completado{
+    color:green;
+}
+
+
+footer{
+    background:#1e3c72;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
